@@ -1,0 +1,15 @@
+# Virtual environment
+env/
+
+# Data and large outputs
+Dataset/
+Output/
+
+# Python & Jupyter cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+.DS_Store
